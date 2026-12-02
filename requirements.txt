@@ -1,0 +1,4 @@
+impacket
+dploot
+bloodyAD
+cryptography
